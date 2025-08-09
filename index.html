@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Password Manager</div>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1>Password Manager</h1>
+        <p>We're thrilled to have you here. Your digital life contains a myraid of password, and we know how challenging
+            it can be to manage them all. That's why we are here to make it easy for you.
+        </p>
+        <h2>Your Passwords <span id="alert">(Copied!)</span></h2>
+        <table>
+            <tr>
+                <th>Website</th>
+                <th>Username</th>
+                <th>Password</th>
+                <th>Delete</th>
+            </tr>
+            
+        </table>
+        <h2>Add a password</h2>
+        <form action="/submit" method="post">
+
+    <!-- Text Input For Website -->
+    <label for="website">Website :</label>
+    <input type="text" id="website" name="website" required>
+    <br><br>
+
+    <!-- Text Input For Username -->
+    <label for="username">Username :</label>
+    <input type="text" id="username" name="username" required>
+    <br><br>
+
+    <!-- Password Input -->
+    <label for="password">Password :</label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+
+    <!-- Submit Button -->
+    <button class="btn" type="submit">Submit</button>
+</form>
+
+    </div>
+    <script src="script.js"></script>
+    
+    <button class="btnsm" onclick="localStorage.removeItem('passwords'); showPasswords(); alert('All entries cleared');">
+  Clear All Passwords
+</button>
+
+</body>
+
+</html>
